@@ -3,6 +3,8 @@ mcercle est un logiciel de gestion libre sous [licence GPLv3](http://en.wikipedi
 > Attention mcercle ne gère pas encore la TVA. il est utilisable seulement par les autoentrepreneurs entre autre.
 Voir le Fork de [sfabry](https://github.com/sfabry) -> http://github.com/sfabry/mcercle
 
+Auteur du projet: Cyril Frausti
+
 ## Caractéristiques principales
 
 * Gestion clients: Carnet d’adresse, interventions/services, devis, factures
@@ -17,3 +19,4 @@ Voir le Fork de [sfabry](https://github.com/sfabry) -> http://github.com/sfabry/
 
 ## Voir le site officiel:
 http://frausti.fr/mcercle-logiciel-de-gestion-libre/
+
