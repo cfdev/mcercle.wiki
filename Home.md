@@ -17,5 +17,10 @@ Auteur du projet: Cyril Frausti
 * Base de données SQLITE – http://www.sqlite.org/
 * Icons Oxygen – http://www.oxygen-icons.org
 
+## Aidez le développeur du projet via paypal:
+ ![Donate](https://www.paypalobjects.com/fr_FR/FR/i/btn/btn_donateCC_LG.gif)
+* [Don de 19,99 €](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=75YN3QWER2V9S)
+* [Don libre](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=72NQ9YWVE8U2W)
+
 ## Builds officiels:
 http://download.frausti.fr/mcercle/
