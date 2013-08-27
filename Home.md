@@ -17,6 +17,5 @@ Auteur du projet: Cyril Frausti
 * Base de données SQLITE – http://www.sqlite.org/
 * Icons Oxygen – http://www.oxygen-icons.org
 
-## Voir le site officiel:
-http://frausti.fr/mcercle-logiciel-de-gestion-libre/
-
+## Builds officiels:
+http://download.frausti.fr/mcercle/
