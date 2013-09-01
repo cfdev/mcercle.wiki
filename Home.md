@@ -1,3 +1,5 @@
+![mcercle](http://download.frausti.fr/mcercle/img/mcercle-logo-presentation.png)
+
 mcercle est un logiciel de gestion libre sous [licence GPLv3](http://en.wikipedia.org/wiki/GPLv3) pour autoentrepreneur, artisans ou PME. Il se veut léger, ergonomique tout en gardant les performances d’un logiciel de gestion professionnel. Il est multiplateforme s’exécutant sous MS windows, GNU Linux et Mac OSx.
 
 > Attention mcercle ne gère pas encore la TVA. il est utilisable seulement par les autoentrepreneurs entre autre.
