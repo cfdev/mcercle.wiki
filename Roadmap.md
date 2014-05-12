@@ -5,3 +5,4 @@
 * Export fichier csv simple.
 * Gestion de plugins pour enrichir l'application.
 * Permettre l'ajout d'image produits dans les devis/facture (revoir le mode d'enregistrement SQL)
+* Mcercle va vérifier sur un dépôt sur il n'y a pas de nouvelle version (utiliser [QHttp](http://qt-project.org/doc/qt-4.8/qhttp.html) pour dl un fichier txt)
