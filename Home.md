@@ -15,6 +15,7 @@ Auteur du projet: Cyril Frausti
 * Qt4 C++ – http://qt-project.org/
 * Base de données SQLITE – http://www.sqlite.org/
 * Icons Oxygen – http://www.oxygen-icons.org
+* Convention de codage : [fichier xml Qtcreator](http://download.frausti.fr/mcercle/qtcreator-mcercle-style.xml).
 
 ## Aidez le développeur du projet via paypal:
  ![Donate](https://www.paypalobjects.com/fr_FR/FR/i/btn/btn_donateCC_LG.gif)
