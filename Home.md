@@ -21,7 +21,3 @@ Auteur du projet: Cyril Frausti
  ![Donate](https://www.paypalobjects.com/fr_FR/FR/i/btn/btn_donateCC_LG.gif)
 * [Don de 29,99 €](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=75YN3QWER2V9S)
 * [Don libre](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=72NQ9YWVE8U2W)
-
-
-## Télécharger la version compilée pour MSWindows 8/7/vista/2000/xp:
-http://boutique.frausti.fr/home/1-mcercle-windows-8-7-vista-2000-xp.html
