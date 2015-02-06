@@ -1,4 +1,4 @@
-![mcercle](http://download.frausti.fr/mcercle/img/mcercle-logo-presentation.png)
+![mcercle](http://cfdev.fr/download/mcercle/img/mcercle-logo-presentation.png)
 
 mcercle est un logiciel de gestion libre sous [licence GPLv3](http://en.wikipedia.org/wiki/GPLv3) pour autoentrepreneur, artisans et TPE. Il se veut léger, ergonomique tout en gardant les performances d’un logiciel de gestion professionnel. Il est multiplateforme s’exécutant sous MS windows, GNU Linux et Mac OSx.
 
@@ -15,7 +15,7 @@ Auteur du projet: Cyril Frausti
 * Qt4 C++ – http://qt-project.org/
 * Base de données SQLITE – http://www.sqlite.org/
 * Icons Oxygen – http://www.oxygen-icons.org
-* Convention de codage : [fichier xml Qtcreator](http://download.frausti.fr/mcercle/qtcreator-mcercle-style.xml).
+* Convention de codage : [fichier xml Qtcreator](http://cfdev.fr/download/mcercle/qtcreator-mcercle-style.xml).
 
 ## Aidez le développeur du projet via paypal:
  ![Donate](https://www.paypalobjects.com/fr_FR/FR/i/btn/btn_donateCC_LG.gif)
