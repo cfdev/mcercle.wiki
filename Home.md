@@ -1,6 +1,6 @@
 ![mcercle](http://cfdev.fr/download/mcercle/img/mcercle-logo-presentation.png)
 
-mcercle is an free invoice/estimate software under [licence GPLv3](http://en.wikipedia.org/wiki/GPLv3) for small/home office. It is light, ergonomic with the performance of a professional management software. It is cross platform running on MS Windows , GNU Linux and Mac OSX.
+mcercle is an free invoice/estimate software under [licence GPLv3](http://en.wikipedia.org/wiki/GPLv3) for small/home office. It is light, ergonomic with the performance of a professional management software. It is cross platform running on MS Windows , GNU Linux and Mac OSX (not official builds for MacOS).
 
 [Official website](http://www.cfdev.fr/mcercle)
 
